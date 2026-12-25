@@ -1,0 +1,17 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "ios": "2.2091",
+    "win": "2.2091",
+    "android": "2.2091"
+  },
+  "id": "gdasherw0rl4.death-counter",
+  "name": "Death Counter",
+  "version": "v1.0.0",
+  "developer": "GDasherW0RL4",
+  "description": "Counts Your Deaths Per Level.",
+
+  "links": {
+    "source": "https://github.com/Areskai2026-GDasher/DeathCounter"
+  }
+}
